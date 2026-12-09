@@ -35,7 +35,7 @@ const english = {
     companySub: "杭州斯古特科技有限公司",
     headline: "Cross-Border Operations for Electric Scooters",
     summary:
-      "Founded in 2024 in Linping, Hangzhou, we are a cross-border e-commerce company focused on electric scooters. Our 12-person team covers visual design, independent store operations, warehousing, logistics, and after-sales service.",
+      "Founded in 2024 in Linping, Hangzhou, we are a cross-border e-commerce company focused on electric scooters. Our 20-person team covers visual design, independent store operations, warehousing, logistics, and after-sales service.",
     primaryCta: "Business Inquiries",
     secondaryCta: "Visit scooter.work",
     gallery: [
@@ -55,7 +55,7 @@ const english = {
     facts: [
       { value: "2024", label: "Founded" },
       { value: "Hangzhou", label: "Location" },
-      { value: "12", label: "Team Size" },
+      { value: "20", label: "Team Size" },
       { value: "EU · NA · AU", label: "Core markets" },
     ],
   },
@@ -208,7 +208,7 @@ const chinese: typeof english = {
     companySub: "Hangzhou Scooter Technology Co., Ltd.",
     headline: "专注电动滑板车出海的跨境电商企业",
     summary:
-      "杭州斯古特科技有限公司成立于 2024 年，总部位于杭州临平。公司团队 12 人，设有运营部、售后部、物流部和视觉设计部，形成了从视觉设计、独立站运营到仓储物流与售后服务的完整出海链路。",
+      "杭州斯古特科技有限公司成立于 2024 年，总部位于杭州临平。公司团队 20 人，设有运营部、售后部、物流部和视觉设计部，形成了从视觉设计、独立站运营到仓储物流与售后服务的完整出海链路。",
     primaryCta: "联系合作",
     secondaryCta: "访问 scooter.work",
     gallery: [
@@ -228,7 +228,7 @@ const chinese: typeof english = {
     facts: [
       { value: "2024 年", label: "成立时间" },
       { value: "杭州临平", label: "公司位于" },
-      { value: "12 人", label: "员工人数" },
+      { value: "20 人", label: "员工人数" },
       { value: "欧洲 · 北美 · 澳洲", label: "覆盖市场" },
     ],
   },
