@@ -46,13 +46,8 @@ const english = {
       },
       {
         src: "/images/company/office-team-1.jpg",
-        alt: "Hangzhou Linping operations office and workspace view 1",
-        label: "Office View 1",
-      },
-      {
-        src: "/images/company/office-team-2.jpg",
-        alt: "Hangzhou Linping operations office and workspace view 2",
-        label: "Office View 2",
+        alt: "Hangzhou Linping operations office and workspace",
+        label: "Hangzhou Office",
       },
     ],
     prevPhoto: "Previous photo",
@@ -224,13 +219,8 @@ const chinese: typeof english = {
       },
       {
         src: "/images/company/office-team-1.jpg",
-        alt: "杭州斯古特科技有限公司办公区实景一",
-        label: "办公实景 1",
-      },
-      {
-        src: "/images/company/office-team-2.jpg",
-        alt: "杭州斯古特科技有限公司办公区实景二",
-        label: "办公实景 2",
+        alt: "杭州斯古特科技有限公司办公区实景",
+        label: "办公实景",
       },
     ],
     prevPhoto: "上一张",
