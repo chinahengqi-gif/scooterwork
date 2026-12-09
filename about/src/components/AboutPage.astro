@@ -564,6 +564,7 @@ const year = new Date().getFullYear();
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center 72%;
   }
   .hero-stage img[hidden] {
     display: none;
@@ -595,7 +596,8 @@ const year = new Date().getFullYear();
   }
   .hero-media-tabs {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     border-top: 1px solid var(--border);
     background: var(--white);
   }
